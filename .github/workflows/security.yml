@@ -1,0 +1,13 @@
+name: Security
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    uses: jineshptl/security-platform/.github/workflows/scan.yml@55d996e60cb9c793772b363cb1adbc14451add66
