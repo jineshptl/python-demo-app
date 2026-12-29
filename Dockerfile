@@ -4,4 +4,4 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py .
 USER nobody
-CMD ["gunicorn", "--no-control-socket", "--bind", "0.0.0.0:8000", "app:app"]
+CMD ["gunicorn", "--no-control-socket", "--bind", "0.0.0.0:8000", "app:ap"]
