@@ -21,3 +21,19 @@ pip install -r requirements.txt
 gunicorn app:app
 curl http://127.0.0.1:8000/health
 ```
+
+## How it works
+
+    pull request -> test, build, scan -> merge -> publish image
+
+## Files
+
+- `app.py`: the app, it only has `/health`
+- `test_app.py`: checks that `/health` works
+- `requirements.txt`: packages the app needs
+- `requirements-dev.txt`: packages for testing
+- `Dockerfile`: builds the image, does not run as root
+- `.dockerignore`: keeps other files out of the image
+- `check-image.sh`: builds the image, starts it, checks `/health`
+- `.github/workflows/ci.yml`: test, build and publish
+- `.github/workflows/security.yml`: runs the security scan
