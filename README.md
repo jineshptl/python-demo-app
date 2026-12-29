@@ -1,5 +1,9 @@
 # Python Demo App
 
+[![Security](https://github.com/jineshptl/python-demo-app/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/jineshptl/python-demo-app/actions/workflows/security.yml)
+
+Checked by [security-platform](https://github.com/jineshptl/security-platform).
+
 A small Flask app with a full pipeline.
 
 A pull request can merge only if:
