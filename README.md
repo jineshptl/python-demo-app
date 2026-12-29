@@ -1,10 +1,19 @@
 # Python Demo App
 
-Small Flask app to test my security-platform.
+A small Flask app with a full pipeline.
+
+A pull request can merge only if:
+
+- the tests pass
+- the app builds and starts
+- the scan finds no serious vulnerability or secret
+
+After the merge, the image is published to GitHub's registry.
 
 ## Run
 
 ```bash
-python -m flask --app app run --port 8000
-curl -i http://127.0.0.1:8000/health
+pip install -r requirements.txt
+gunicorn app:app
+curl http://127.0.0.1:8000/health
 ```
